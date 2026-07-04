@@ -72,7 +72,7 @@ flowchart TD
     CompareRecents --> CalcSim[calculateSimilarity Procedure]
     CalcSim --> AddFavBonus{Is it user's Favorite Genre?}
     
-    AddFavBonus -->|Yes| Add50[Add 50 Bonus Points] --> PushBuffer[Push [Song ID, Total Score] to Buffer]
+    AddFavBonus -->|Yes| Add50[Add 50 Bonus Points] --> PushBuffer["Push [Song ID, Total Score] to Buffer"]
     AddFavBonus -->|No| PushBuffer
     
     PushBuffer --> DoneAll{Checked all songs?}
