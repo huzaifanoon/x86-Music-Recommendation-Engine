@@ -1,0 +1,7 @@
+<Solution>
+  <Configurations>
+    <Platform Name="x64" />
+    <Platform Name="x86" />
+  </Configurations>
+  <Project Path="MusicEngine.vcxproj" Id="11e41cf8-8a0f-4a65-b495-aa450b685b94" />
+</Solution>

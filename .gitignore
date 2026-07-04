@@ -1,0 +1,26 @@
+# Visual Studio build and cache folders
+.vs/
+[Dd]ebug/
+[Rr]elease/
+x64/
+x88/
+[Bb]in/
+[Oo]bj/
+MusicEngine/Debug/
+MusicEngine/x64/
+
+# Visual Studio user-specific files
+*.vcxproj.user
+*.suo
+*.user
+*.userossc
+*.sln.docstates
+
+# Reports and temporary documents (per user request)
+*.pdf
+*.docx
+*.doc
+*.pptx
+*.ppt
+*.xlsx
+*.xls
